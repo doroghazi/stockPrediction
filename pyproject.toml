@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-predictor"
+version = "0.1.0"
+description = "CLI tool for stock price modeling with Reddit sentiment signals"
+authors = [{name = "eli"}]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "yfinance>=0.2",
+    "scikit-learn>=1.5",
+    "torch==2.4.1+cu118",
+    "requests>=2.32",
+    "feedparser>=6.0",
+    "vaderSentiment>=3.3",
+    "tqdm>=4.66",
+    "matplotlib>=3.9",
+    "streamlit>=1.38",
+    "plotly>=5.24"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0"
+]
+
+[project.scripts]
+stock-predictor = "stock_predictor.cli:main"

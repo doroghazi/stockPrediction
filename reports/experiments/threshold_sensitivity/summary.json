@@ -1,0 +1,15 @@
+{
+  "rows": [
+    {
+      "label": "buy_0p15",
+      "buy_threshold": 0.15,
+      "sell_threshold": -0.15,
+      "final_capital": 1517.788782701683,
+      "cumulative_return_pct": 0.5177887827016829,
+      "win_rate": 0.5658627087198516,
+      "executed_trades": 539,
+      "backtest_path": "reports/experiments/threshold_sensitivity/buy_0p15/strategy_backtests.json",
+      "predictions_path": "reports/experiments/threshold_sensitivity/buy_0p15/sentiment_live_preds.csv"
+    }
+  ]
+}

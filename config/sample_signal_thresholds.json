@@ -1,0 +1,252 @@
+{
+  "AAPL": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ADBE": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "AI": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "AMD": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "AMZN": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ANET": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ARM": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "AVGO": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "BCRX": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "BEAM": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "BIIB": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "BNTX": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "CRM": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "CRSP": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "CRWD": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "DDOG": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "DUK": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "EDIT": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ENPH": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ESTC": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "FSLR": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "GEV": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "GILD": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "GOOGL": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ILMN": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "INTC": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "JNJ": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "MA": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "META": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "MRNA": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "MSFT": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "MU": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NEE": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NET": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NFLX": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NOW": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NTLA": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "NVDA": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ORCL": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "PANW": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "PLTR": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "QCOM": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "REGN": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "SMCI": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "SNOW": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "TSLA": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "V": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "VRTX": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "WMT": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  },
+  "ZS": {
+    "buy_threshold": 0.015,
+    "column": "y_pred_zscore",
+    "sell_threshold": -0.1
+  }
+}

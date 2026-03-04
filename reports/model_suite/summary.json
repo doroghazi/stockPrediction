@@ -1,0 +1,90 @@
+{
+  "generated_at": "2025-12-23T22:05:18.336746+00:00",
+  "window_days": 756,
+  "tickers": [
+    "AAPL",
+    "ADBE",
+    "AI",
+    "AMD",
+    "AMZN",
+    "ANET",
+    "ARM",
+    "AVGO",
+    "BCRX",
+    "BEAM",
+    "BIIB",
+    "BNTX",
+    "CRM",
+    "CRSP",
+    "CRWD",
+    "DDOG",
+    "DUK",
+    "EDIT",
+    "ENPH",
+    "ESTC",
+    "FSLR",
+    "GEV",
+    "GILD",
+    "GOOGL",
+    "ILMN",
+    "INTC",
+    "JNJ",
+    "MA",
+    "META",
+    "MRNA",
+    "MSFT",
+    "MU",
+    "NEE",
+    "NET",
+    "NFLX",
+    "NOW",
+    "NTLA",
+    "NVDA",
+    "ORCL",
+    "PANW",
+    "PLTR",
+    "QCOM",
+    "REGN",
+    "SMCI",
+    "SNOW",
+    "TSLA",
+    "V",
+    "VRTX",
+    "WMT",
+    "ZS"
+  ],
+  "models": [
+    {
+      "model_type": "rf",
+      "metrics": {
+        "rmse": 0.03309497039793641,
+        "mae": 0.021200379661656873,
+        "r2": -0.047786779518416866
+      },
+      "rows": 20750,
+      "signal_counts": {
+        "hold": 14670,
+        "buy": 3354,
+        "sell": 2726
+      },
+      "walk_forward": true,
+      "predictions_path": "reports/model_suite/rf_predictions.csv"
+    },
+    {
+      "model_type": "ensemble",
+      "metrics": {
+        "rmse": 0.03351979017290222,
+        "mae": 0.022059751558656845,
+        "r2": -0.08205781328686151
+      },
+      "rows": 20750,
+      "signal_counts": {
+        "sell": 10905,
+        "buy": 5269,
+        "hold": 4576
+      },
+      "walk_forward": true,
+      "predictions_path": "reports/model_suite/ensemble_predictions.csv"
+    }
+  ]
+}

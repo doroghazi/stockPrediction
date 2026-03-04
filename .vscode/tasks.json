@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "pytest",
+			"type": "shell",
+			"command": "/home/eli/new/.venv/bin/python",
+			"args": [
+				"-m",
+				"pytest"
+			],
+			"group": "test"
+		}
+	]
+}

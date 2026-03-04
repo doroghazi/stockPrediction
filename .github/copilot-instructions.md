@@ -1,0 +1,9 @@
+- [x] Verify copilot-instructions.md exists — 2025-12-20
+- [x] Clarify project requirements — Stock prediction CLI in Python using yfinance+pandas+scikit-learn
+- [x] Scaffold the project
+- [x] Customize the project
+- [x] Install required extensions
+- [x] Compile the project
+- [x] Create and run task (if needed)
+- [x] Launch the project (if requested)
+- [x] Ensure documentation is complete
